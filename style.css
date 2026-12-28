@@ -1,0 +1,65 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Outfit', sans-serif; background: #F1F0EE; }
+
+.hero {
+  height: 52vw;
+  background: url('images/hero.png') center / cover;
+  color: white;
+}
+
+header { display: flex; align-items: center; padding: 3.5vw 12.4vw 0; }
+.logo { font-family: 'Playfair Display', serif; font-size: 1.6vw; }
+nav { display: flex; gap: 2vw; margin-left: 18vw; }
+nav a { color: white; text-decoration: none; font-size: 0.9vw; }
+
+.hero-text { padding: 9vw 0 0 12.4vw; }
+.hero-text span { font-size: 0.9vw; letter-spacing: 0.2vw; }
+h1 { font-family: 'Playfair Display', serif; font-size: 3.7vw; line-height: 1.2; margin: 1vw 0; }
+p { font-size: 0.9vw; line-height: 1.6; }
+
+.button {
+  display: inline-block;
+  margin-top: 1vw;
+  padding: 0.7vw 2.2vw;
+  background: white;
+  color: black;
+  border-radius: 3vw;
+  text-decoration: none;
+  font-size: 0.9vw;
+}
+.categories { display: flex; justify-content: center; gap: 7vw; padding: 3vw 0; background: #E2D9C8; color: #3B2F26; text-align: center; font-size: 0.9vw; }
+.categories b { display: block; font-size: 2.2vw; }
+
+.coffee { padding: 4vw 11.6vw; }
+h2 { font-family: 'Playfair Display', serif; font-size: 1.4vw; text-align: center; text-transform: uppercase; margin: 0 0 3vw; }
+.cards { display: flex; justify-content: space-between; }
+.card { position: relative; width: 17.4vw; padding: 0.8vw; border: 1px solid #E2D9C8; border-radius: 0.8vw; }
+.card img { display: block; width: 100%; height: 19vw; object-fit: cover; border-radius: 0.6vw; }
+.heart { position: absolute; top: 1.4vw; right: 1.6vw; color: white; font-size: 1.4vw; }
+.card h3 { font-size: 1.3vw; margin: 0.8vw 0 0.3vw; }
+.card p { font-size: 0.8vw; margin: 0 0 0.8vw; }
+.bottom { display: flex; justify-content: space-between; align-items: center; font-size: 0.9vw; font-weight: bold; }
+.bottom button { background: #2E0000; color: white; border: 0; border-radius: 0.5vw; padding: 0.6vw 1.4vw; font-size: 0.75vw; cursor: pointer; }
+.beans { display: flex; align-items: center; height: 17.4vw; background: #E2D9C8; overflow: hidden; }
+.beans img { height: 100%; max-width: 30vw; object-fit: contain; }
+.beans div { margin-left: 4vw; margin-right: auto; }
+.beans h3 { font-family: 'Playfair Display', serif; font-size: 1.8vw; margin: 0; }
+.button.dark { background: #36271B; color: white; }
+.reviews { padding: 4vw 11.6vw; text-align: center; }
+.reviews h2 span { text-transform: none; }
+.review-list { display: flex; justify-content: space-between; }
+.review { width: 20vw; padding: 1.2vw; background: #E2D9C8; border-radius: 0.8vw; text-align: left; font-size: 0.8vw; }
+.user { display: flex; align-items: center; gap: 0.7vw; }
+.user img { width: 2.6vw; height: 2.6vw; border-radius: 50%; object-fit: cover; }
+.stars { margin-left: auto; color: #E8A317; font-size: 1vw; }
+.review p { font-size: 0.75vw; margin: 0.8vw 0 0; }
+
+.subscribe { display: flex; justify-content: space-between; align-items: center; height: 17vw; background: #E2D9C8; text-align: center; overflow: hidden; }
+.subscribe img { width: 16vw; height: 100%; object-fit: cover; }
+.subscribe h3 { font-family: 'Playfair Display', serif; font-size: 1.6vw; margin: 0; }
+.subscribe input { width: 18vw; padding: 0.6vw 1vw; border: 0; border-radius: 2vw; font-size: 0.85vw; }
+.subscribe button { padding: 0.6vw 1.4vw; border: 0; border-radius: 2vw; background: #36271B; color: white; font-size: 0.85vw; cursor: pointer; }
+
+footer { display: flex; justify-content: space-between; padding: 3vw 11.6vw; background: #36271B; color: white; font-size: 0.8vw; line-height: 2; }
+footer b { display: block; }
+footer small { font-family: 'Outfit', sans-serif; font-size: 0.7vw; }
